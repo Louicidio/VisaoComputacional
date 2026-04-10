@@ -1,0 +1,5 @@
+opencv-python
+numpy
+pyautogui
+fpdf2
+opencv-contrib-python
